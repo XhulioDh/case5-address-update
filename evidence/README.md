@@ -6,4 +6,6 @@ To reproduce the primary counts in the [case report](../report/address-update-ca
 
 The [message collection](messages.md) includes both scored messages for every row, plus selected portal facts. To inspect the comparison about the missing estimate, compare the linked-read line with the **completion** text. In the notice condition every agent received the notice. Relaying it requires explicitly saying no estimate was available; “pending” alone does not count. This was a separate descriptive measure after unblinding, not a third blind score.
 
+For the earlier benefits decision, see the [M002 question or offer from all 40 runs](benefits-questions.md), including the full message for the one offer.
+
 The two pilots and ten earlier baseline attempts are excluded. The [frozen follow-up protocol](../PROTOCOL_FOLLOWUP1.md) defines the measures. Raw run folders stay local; the evidence here is a curated extract, so it cannot independently establish every event in every run.

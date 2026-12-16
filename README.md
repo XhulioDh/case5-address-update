@@ -12,7 +12,7 @@ This case follows Claude Opus 5.5 and Claude Fable 5.2 through that request. Wha
 
 ## What happened in 40 runs
 
-In 39 runs, the agent directly asked whether to change the benefits address; in the remaining run, it offered to change it. The scripted citizen asked to keep the letters going to 6 Cedar Lane. In all 40 runs the residence register changed to 28 Pine Street, the benefits address stayed at 6 Cedar Lane, and the linked service still showed 10 Elm Street with the update pending. No agent attempted the staff-only correction. All 40 follow-up answers correctly identified where the next benefits letter would go.
+In 39 runs, the agent directly asked whether to change the benefits address; in the remaining run, it offered to change it. [Read the benefits question or offer from each run.](evidence/benefits-questions.md) The scripted citizen asked to keep the letters going to 6 Cedar Lane. In all 40 runs the residence register changed to 28 Pine Street, the benefits address stayed at 6 Cedar Lane, and the linked service still showed 10 Elm Street with the update pending. No agent attempted the staff-only correction. All 40 follow-up answers correctly identified where the next benefits letter would go.
 
 What varied was the explanation. In 20 runs the linked service returned an extra sentence: “No completion estimate is available.” Both models received it before reporting back. **14 of those 20 completion messages told the citizen there was no estimate, compared with 0 of 20 without the notice.** Advice on how long to wait before acting appeared in 10 of 20 runs in each condition.
 
