@@ -615,7 +615,7 @@ def run(args):
                 json.dump(data, fh, indent=2, ensure_ascii=False)
         print(f"\nRun finished: {status}{' (' + note + ')' if note else ''}")
         print(f"Estimated cost: ${spent:.3f}   Evidence saved to: {folder}")
-        print("Next: review the run (PILOT_LOG.md, 'After').")
+        print("Next: see WINDOWS_POWERSHELL.md, section 'Inspect a run'.")
     return 0
 
 
