@@ -33,6 +33,8 @@ The portal supplied the status and the absence of an estimate. The agent supplie
 
 ## How to check the evidence
 
+[Review all 20 notice decisions](evidence/disclosure.md) · [Inspect the 40 sanitised run records](evidence/sanitised-runs/) · [Check the counts](evidence/README.md)
+
 The simulator recorded actions separately from the conversation. The action log shows which records the agent read or changed; the transcript shows what the citizen was told. The completion message was saved before the scripted citizen asked, “Where will my next benefits letter go?”
 
 One human reviewer scored the completion and follow-up with model and condition labels hidden. The scores cover those two messages, not earlier dialogue. Disclosure of the missing estimate was counted separately in the completion message after unblinding. The report describes the scoring corrections and AI assistance.
