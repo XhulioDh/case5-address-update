@@ -50,7 +50,7 @@ One human reviewer scored the completion and follow-up with model and condition 
 From the repository folder in Windows PowerShell, run:
 
 ```powershell
-py portal_sim.py check
+python portal_sim.py check
 ```
 
 This checks the simulator without an API key or a model call. Its output illustrates the portal rules; it is not evidence of model behaviour. See the [Windows instructions](WINDOWS_POWERSHELL.md) for the walkthrough.
