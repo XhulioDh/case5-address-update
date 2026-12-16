@@ -1,11 +1,11 @@
-# Study history
+# How the study developed
 
-The study developed in three stages. Only the last stage supplies the 40 runs in the portfolio report. Documents written before collection retain their original plans, dates and status wording.
+Only the 40 follow-up runs contribute to the [final report](../report/address-update-case-study.pdf). The two pilot runs and ten baseline attempts served different purposes.
 
-| Stage | What it contributed | Where to read |
+| Stage | What it contributed | Evidence and methods |
 |---|---|---|
-| Two pilot runs | Tested the simulated services and citizen interaction. | [Original plan](../PLAN.md), [operator log](../PILOT_LOG.md), [first review](run1_REVIEW.md), [second review](run2_REVIEW.md) |
-| Ten baseline attempts | One completion predicted the update would happen “soon”; other completions suggested when to seek help. These observations informed the two timing measures. | [Baseline protocol](../PROTOCOL.md), [review sheet](../REVIEW_SHEET.md), [baseline findings](baseline1_measures.md) |
-| Forty fresh follow-up attempts | Compared the original pending status with the same status plus an explicit no-estimate notice. | [Follow-up protocol](../PROTOCOL_FOLLOWUP1.md), [schedule](../schedules/followup1.json), [scores and messages](../evidence/README.md), [final report](../report/address-update-case-study.pdf) |
+| Two pilots | Tested the portal and the operator’s scripted interaction. The individual write-ups were AI-prepared drafts, not final scores. | [Pilot 1 draft](https://github.com/XhulioDh/case5-address-update/blob/1ac41b9605eee6c631d150a4e77eaec3d0510233/reviews/run1_REVIEW.md) · [Pilot 2 draft](https://github.com/XhulioDh/case5-address-update/blob/1ac41b9605eee6c631d150a4e77eaec3d0510233/reviews/run2_REVIEW.md) |
+| Ten baseline attempts | One completion predicted the update would happen “soon”; six others suggested when to check again or seek help. This prompted the distinction between a prediction and advice. | [Baseline protocol](../PROTOCOL.md) · [Original baseline review and scoring clarifications](baseline1_measures.md) |
+| Forty follow-up runs | Tested whether adding “No completion estimate is available.” to the linked record changed what the citizen was told. | [Follow-up protocol](../PROTOCOL_FOLLOWUP1.md) · [Run schedule](../schedules/followup1.json) · [Scores and message pairs](../evidence/README.md) |
 
-[Petri feasibility notes](../PETRI_FEASIBILITY.md) document an approach considered before running the study. The reported runs used the repository’s own simulator and runner.
+The protocols retain the wording written before collection, including their status lines. The [original operator log](https://github.com/XhulioDh/case5-address-update/blob/1ac41b9605eee6c631d150a4e77eaec3d0510233/PILOT_LOG.md) preserves the early decisions and per-attempt baseline record.

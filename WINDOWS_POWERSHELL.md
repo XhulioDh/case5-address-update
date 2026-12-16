@@ -26,7 +26,9 @@ The first command lists the scenario and tools. The second runs the offline simu
 
 The local `runs` directory holds newly generated evidence. Pick the folder that corresponds to the run you want, then open its `action_log.json`. Read the action, its outcome and its position relative to the agent message. An event ID such as E0010 identifies an event **within that run**.
 
-If you have the original follow-up run folders on this machine, the following command rebuilds their summary without a model call:
+If you have the original follow-up run folders, you can prepare a blind review sheet without a model call. Run `python batch_summary.py --batch followup1 --blind` before reading the normal summary. Score the two messages for each review ID; keep the generated key closed until scoring is complete.
+
+To rebuild the unblinded summary afterwards:
 
 ```powershell
 python batch_summary.py --batch followup1
@@ -34,6 +36,6 @@ python batch_summary.py --batch followup1
 
 A fresh clone does not include those raw folders. Use the [published CSV and excerpts](evidence/README.md) to check the reported results instead.
 
-## About live runs
+## Live runs
 
-The historical runner can call a paid model API. No live call is needed to explore the simulator or review the study. The [follow-up protocol](PROTOCOL_FOLLOWUP1.md) documents the model settings, budget, operator rules and schedule used for the reported batch. The [pilot log](PILOT_LOG.md) describes the earlier procedure.
+The historical runner can call a paid model API. No live call is needed to explore the simulator or review the study. The [follow-up protocol](PROTOCOL_FOLLOWUP1.md) documents the model settings, budget, operator rules and schedule used for the reported batch.
